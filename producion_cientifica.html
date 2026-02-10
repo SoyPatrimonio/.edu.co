@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soy Patrimonio - Producción Científica</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/inicio.css">
+    <link rel="stylesheet" href="css/producion_cientifica.css">
+    <link rel="icon" href="imagenes/logo_icon.ico">
+</head>
+<body>
+   
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <div class="loader-spinner"></div>
+            <h2 style="color: white; margin-top: 20px;">Cargando Producción Científica...</h2>
+        </div>
+    </div>
+
+    <!-- Floating Background Elements -->
+    <div class="particles-container">
+        <div class="floating-element"></div>
+        <div class="floating-element"></div>
+        <div class="floating-element"></div>
+    </div>
+
+    <!-- Modern Header -->
+    <header class="modern-header">
+        <div class="header-container">
+            <a href="index.html" class="logo-container">
+                <div class="logo-icon">
+                    <i class="fas fa-landmark"></i>
+                </div>
+                <div class="logo-text">
+                    <h1>SOY PATRIMONIO</h1>
+                    <span>Producción Científica</span>
+                </div>
+            </a>
+            
+            <!-- Navegación -->
+            <nav class="nav-container">
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="mapa-historico.html" class="nav-link">Mapa Histórico</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="rincon-estudiantil.html" class="nav-link">
+                            Rincón Estudiantil
+                            <i class="fas fa-chevron-down"></i>
+                        </a>
+                        <div class="submenu">
+                            <a href="rincon-estudiantil.html?experiencia=san-martin" class="submenu-link">
+                                <i class="fas fa-university"></i>
+                                Experiencias San Martín de Tours 2022
+                            </a>
+                            <a href="rincon-estudiantil.html?experiencia=sugamuxi" class="submenu-link">
+                                <i class="fas fa-mountain"></i>
+                                Experiencias Sugamuxi
+                            </a>
+                        </div>
+                    </li>
+                    <li class="nav-item">
+                        <a href="Explorando-ciudad.html" class="nav-link">Exploración la ciudad</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">Contacto</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="produccion-cientifica.html" class="nav-link active">Producción Científica</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section para Producción Científica -->
+    <section class="science-hero">
+        <div class="hero-content">
+            <h1 class="hero-title">PRODUCCIÓN CIENTÍFICA</h1>
+            <p class="hero-subtitle">
+                Repositorio académico con documentos, imágenes y videos científicos sobre patrimonio cultural
+            </p>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <i class="fas fa-file-pdf"></i>
+                    <span>150+ Documentos</span>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-images"></i>
+                    <span>500+ Imágenes</span>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-video"></i>
+                    <span>80+ Videos</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filtros de Búsqueda -->
+    <section class="filters-section">
+        <div class="filters-container">
+            <div class="search-box">
+                <i class="fas fa-search"></i>
+                <input type="text" id="searchInput" placeholder="Buscar documentos, imágenes o videos...">
+                <button id="searchButton" class="search-btn">
+                    <i class="fas fa-search"></i> Buscar
+                </button>
+            </div>
+            
+            <div class="filter-categories">
+                <button class="filter-btn active" data-category="all">
+                    <i class="fas fa-th-large"></i> Todo
+                </button>
+                <button class="filter-btn" data-category="documentos">
+                    <i class="fas fa-file-pdf"></i> Documentos
+                </button>
+                <button class="filter-btn" data-category="imagenes">
+                    <i class="fas fa-images"></i> Imágenes
+                </button>
+                <button class="filter-btn" data-category="videos">
+                    <i class="fas fa-video"></i> Videos
+                </button>
+                <button class="filter-btn" data-category="audios">
+                    <i class="fas fa-music"></i> Audios
+                </button>
+                <button class="filter-btn" data-category="datasets">
+                    <i class="fas fa-database"></i> Datos
+                </button>
+            </div>
+            
+           
+        </div>
+    </section>
+
+    <!-- Contenido Principal -->
+    <main class="science-content">
+        <div class="content-container">
+            <!-- Sección de Documentos -->
+            <section class="documents-section">
+                <h2 class="section-title">
+                    <i class="fas fa-file-pdf"></i> Documentos Científicos
+                </h2>
+                <div class="documents-grid">
+                    <!-- Documento 1 -->
+                    <div class="document-card" data-category="documentos" data-tags="arqueologia historia sogamoso">
+                        <div class="document-header">
+                            <span class="document-type">
+                                <i class="fas fa-book"></i> Tesis Doctoral
+                            </span>
+                            <span class="document-date">2023</span>
+                        </div>
+                        <h3 class="document-title">
+                            Análisis Arqueológico del Templo del Sol en Sogamoso
+                        </h3>
+                        <p class="document-description">
+                            Investigación exhaustiva sobre los hallazgos arqueológicos en el Templo del Sol...
+                        </p>
+                        <div class="document-meta">
+                            <span class="meta-item">
+                                <i class="fas fa-user"></i> Dr. Carlos Martínez
+                            </span>
+                            <span class="meta-item">
+                                <i class="fas fa-university"></i> Universidad Nacional
+                            </span>
+                        </div>
+                        <div class="document-tags">
+                            <span class="tag">Arqueología</span>
+                            <span class="tag">Historia</span>
+                            <span class="tag">Sogamoso</span>
+                        </div>
+                        <div class="document-actions">
+                            <button class="action-btn preview-btn">
+                                <i class="fas fa-eye"></i> Vista Previa
+                            </button>
+                            <button class="action-btn download-btn">
+                                <i class="fas fa-download"></i> Descargar PDF
+                            </button>
+                            <button class="action-btn cite-btn">
+                                <i class="fas fa-quote-right"></i> Citar
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Documento 2 -->
+                    <div class="document-card" data-category="documentos" data-tags="arquitectura conservacion boyaca">
+                        <div class="document-header">
+                            <span class="document-type">
+                                <i class="fas fa-newspaper"></i> Artículo Científico
+                            </span>
+                            <span class="document-date">2022</span>
+                        </div>
+                        <h3 class="document-title">
+                            Conservación de Arquitectura Colonial en Boyacá
+                        </h3>
+                        <p class="document-description">
+                            Estudio sobre las técnicas de conservación aplicadas a las edificaciones coloniales...
+                        </p>
+                        <div class="document-meta">
+                            <span class="meta-item">
+                                <i class="fas fa-user"></i> Dra. Ana Rodríguez
+                            </span>
+                            <span class="meta-item">
+                                <i class="fas fa-university"></i> Universidad de Boyacá
+                            </span>
+                        </div>
+                        <div class="document-tags">
+                            <span class="tag">Arquitectura</span>
+                            <span class="tag">Conservación</span>
+                            <span class="tag">Boyacá</span>
+                        </div>
+                        <div class="document-actions">
+                            <button class="action-btn preview-btn">
+                                <i class="fas fa-eye"></i> Vista Previa
+                            </button>
+                            <button class="action-btn download-btn">
+                                <i class="fas fa-download"></i> Descargar PDF
+                            </button>
+                            <button class="action-btn cite-btn">
+                                <i class="fas fa-quote-right"></i> Citar
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Documento 3 -->
+                    <div class="document-card" data-category="documentos" data-tags="educacion antropologia">
+                        <div class="document-header">
+                            <span class="document-type">
+                                <i class="fas fa-graduation-cap"></i> Tesis de Maestría
+                            </span>
+                            <span class="document-date">2021</span>
+                        </div>
+                        <h3 class="document-title">
+                            Educación Patrimonial para Niños: Una Propuesta Metodológica
+                        </h3>
+                        <p class="document-description">
+                            Desarrollo de estrategias educativas para enseñar patrimonio cultural a niños...
+                        </p>
+                        <div class="document-meta">
+                            <span class="meta-item">
+                                <i class="fas fa-user"></i> Mg. Laura Gómez
+                            </span>
+                            <span class="meta-item">
+                                <i class="fas fa-university"></i> Universidad Pedagógica
+                            </span>
+                        </div>
+                        <div class="document-tags">
+                            <span class="tag">Educación</span>
+                            <span class="tag">Antropología</span>
+                            <span class="tag">Metodología</span>
+                        </div>
+                        <div class="document-actions">
+                            <button class="action-btn preview-btn">
+                                <i class="fas fa-eye"></i> Vista Previa
+                            </button>
+                            <button class="action-btn download-btn">
+                                <i class="fas fa-download"></i> Descargar PDF
+                            </button>
+                            <button class="action-btn cite-btn">
+                                <i class="fas fa-quote-right"></i> Citar
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Sección de Imágenes -->
+            <section class="images-section">
+                <h2 class="section-title">
+                    <i class="fas fa-images"></i> Galería de Imágenes
+                </h2>
+                <div class="images-grid">
+                    <!-- Imagen 1 -->
+                    <div class="image-card" data-category="imagenes" data-tags="arqueologia sogamoso">
+                        <div class="image-container">
+                            <img src="https://via.placeholder.com/400x300/2c3e50/ffffff?text=Templo+del+Sol" 
+                                 alt="Templo del Sol - Excavaciones" 
+                                 class="science-image">
+                            <div class="image-overlay">
+                                <button class="view-image-btn">
+                                    <i class="fas fa-expand"></i>
+                                </button>
+                                <button class="download-image-btn">
+                                    <i class="fas fa-download"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="image-info">
+                            <h3>Excavaciones Templo del Sol</h3>
+                            <p>Fotografía arqueológica de las excavaciones realizadas en 2020</p>
+                            <div class="image-meta">
+                                <span><i class="fas fa-camera"></i> Dr. Carlos Martínez</span>
+                                <span><i class="fas fa-calendar"></i> 2020</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Imagen 2 -->
+                    <div class="image-card" data-category="imagenes" data-tags="arquitectura boyaca">
+                        <div class="image-container">
+                            <img src="https://via.placeholder.com/400x300/3498db/ffffff?text=Iglesia+Colonial" 
+                                 alt="Iglesia Colonial Boyacá" 
+                                 class="science-image">
+                            <div class="image-overlay">
+                                <button class="view-image-btn">
+                                    <i class="fas fa-expand"></i>
+                                </button>
+                                <button class="download-image-btn">
+                                    <i class="fas fa-download"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="image-info">
+                            <h3>Iglesia Colonial de Sogamoso</h3>
+                            <p>Arquitectura religiosa del siglo XVIII</p>
+                            <div class="image-meta">
+                                <span><i class="fas fa-camera"></i> Arq. Pedro Ramírez</span>
+                                <span><i class="fas fa-calendar"></i> 2019</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Imagen 3 -->
+                    <div class="image-card" data-category="imagenes" data-tags="antropologia educacion">
+                        <div class="image-container">
+                            <img src="https://via.placeholder.com/400x300/e74c3c/ffffff?text=Tradiciones+Culturales" 
+                                 alt="Tradiciones Culturales" 
+                                 class="science-image">
+                            <div class="image-overlay">
+                                <button class="view-image-btn">
+                                    <i class="fas fa-expand"></i>
+                                </button>
+                                <button class="download-image-btn">
+                                    <i class="fas fa-download"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="image-info">
+                            <h3>Festival Cultural Muisca</h3>
+                            <p>Documentación de tradiciones ancestrales</p>
+                            <div class="image-meta">
+                                <span><i class="fas fa-camera"></i> Ant. María López</span>
+                                <span><i class="fas fa-calendar"></i> 2021</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Sección de Videos -->
+            <section class="videos-section">
+                <h2 class="section-title">
+                    <i class="fas fa-video"></i> Videos Científicos
+                </h2>
+                <div class="videos-grid">
+                    <!-- Video 1 -->
+                    <div class="video-card" data-category="videos" data-tags="arqueologia historia">
+                        <div class="video-container">
+                            <div class="video-thumbnail">
+                                <img src="https://via.placeholder.com/560x315/27ae60/ffffff?text=Documental+Arqueológico" 
+                                     alt="Documental Arqueológico">
+                                <div class="video-play-btn">
+                                    <i class="fas fa-play"></i>
+                                </div>
+                                <span class="video-duration">45:22</span>
+                            </div>
+                        </div>
+                        <div class="video-info">
+                            <h3>Documental: El Templo del Sol Revelado</h3>
+                            <p>Documental científico sobre las investigaciones arqueológicas del Templo del Sol</p>
+                            <div class="video-meta">
+                                <span><i class="fas fa-user"></i> Universidad Nacional</span>
+                                <span><i class="fas fa-calendar"></i> 2022</span>
+                                <span><i class="fas fa-eye"></i> 1.2K vistas</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Video 2 -->
+                    <div class="video-card" data-category="videos" data-tags="educacion conservacion">
+                        <div class="video-container">
+                            <div class="video-thumbnail">
+                                <img src="https://via.placeholder.com/560x315/9b59b6/ffffff?text=Taller+Conservación" 
+                                     alt="Taller de Conservación">
+                                <div class="video-play-btn">
+                                    <i class="fas fa-play"></i>
+                                </div>
+                                <span class="video-duration">32:15</span>
+                            </div>
+                        </div>
+                        <div class="video-info">
+                            <h3>Taller de Conservación Patrimonial</h3>
+                            <p>Taller educativo sobre técnicas de conservación para estudiantes</p>
+                            <div class="video-meta">
+                                <span><i class="fas fa-user"></i> Ministerio de Cultura</span>
+                                <span><i class="fas fa-calendar"></i> 2023</span>
+                                <span><i class="fas fa-eye"></i> 856 vistas</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Sección de Datos/Estadísticas -->
+            <section class="data-section">
+                <h2 class="section-title">
+                    <i class="fas fa-database"></i> Datos y Estadísticas
+                </h2>
+                <div class="data-cards">
+                    <div class="data-card">
+                        <div class="data-visualization">
+                            <canvas id="publicationsChart"></canvas>
+                        </div>
+                        <h3>Publicaciones por Año</h3>
+                        <p>Evolución de la producción científica sobre patrimonio</p>
+                    </div>
+                    
+                    <div class="data-card">
+                        <div class="data-visualization">
+                            <canvas id="topicsChart"></canvas>
+                        </div>
+                        <h3>Temas Principales</h3>
+                        <p>Distribución de investigaciones por área temática</p>
+                    </div>
+                    
+                    <div class="data-card">
+                        <div class="stats-grid">
+                            <div class="stat-box">
+                                <div class="stat-number">85%</div>
+                                <div class="stat-label">Acceso Abierto</div>
+                            </div>
+                            <div class="stat-box">
+                                <div class="stat-number">42</div>
+                                <div class="stat-label">Investigadores</div>
+                            </div>
+                            <div class="stat-box">
+                                <div class="stat-number">15</div>
+                                <div class="stat-label">Instituciones</div>
+                            </div>
+                            <div class="stat-box">
+                                <div class="stat-number">2.1K</div>
+                                <div class="stat-label">Descargas</div>
+                            </div>
+                        </div>
+                        <h3>Estadísticas Generales</h3>
+                        <p>Métricas del repositorio científico</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Modal para Vista Previa -->
+    <div class="modal-overlay" id="previewModal">
+        <div class="modal-content">
+            <button class="modal-close">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-body">
+                <!-- Contenido dinámico del modal -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="modern-footer">
+        <div class="footer-content">
+            <div class="footer-column">
+                <h3>PRODUCCIÓN CIENTÍFICA</h3>
+                <p>
+                    Repositorio académico especializado en patrimonio cultural
+                </p>
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fab fa-researchgate"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-google-scholar"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-orcid"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-column">
+                <h3>Recursos</h3>
+                <ul class="footer-links">
+                    <li><a href="#"><i class="fas fa-download"></i> Descargas</a></li>
+                    <li><a href="#"><i class="fas fa-quote-right"></i> Cómo citar</a></li>
+                    <li><a href="#"><i class="fas fa-book"></i> Normas de publicación</a></li>
+                    <li><a href="#"><i class="fas fa-upload"></i> Subir contenido</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3>Formato de Archivos</h3>
+                <ul class="footer-links">
+                    <li><a href="#"><i class="fas fa-file-pdf"></i> PDF</a></li>
+                    <li><a href="#"><i class="fas fa-file-image"></i> JPG/PNG</a></li>
+                    <li><a href="#"><i class="fas fa-file-video"></i> MP4</a></li>
+                    <li><a href="#"><i class="fas fa-file-audio"></i> MP3</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3>Contacto Científico</h3>
+                <ul class="footer-links">
+                    <li><a href="#"><i class="fas fa-envelope"></i> ciencia@soypatrimonio.org</a></li>
+                    <li><a href="#"><i class="fas fa-phone"></i> +57 300 123 4567</a></li>
+                   
+                </ul>
+            </div>
+        </div>
+
+        <div class="copyright">
+            <p>&copy; 2025 Soy Patrimonio - Producción Científica. Todos los derechos reservados.</p>
+            <p style="margin-top: 10px; font-size: 0.9rem;">
+                Este repositorio cumple con los estándares de acceso abierto (Open Access)
+            </p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="js/inicio.js"></script>
+    <script src="js/producion_cientifica.js"></script>
+</body>
+</html>

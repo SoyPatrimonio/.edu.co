@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explorando la Ciudad - Soy Patrimonio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/inicio.css">
+    <link rel="stylesheet" href="css/Explorando -ciudad.css">
+    <link rel="icon" href="imagenes/logo_icon.ico">
+</head>
+<body>
+   
+    <!-- Floating Background Elements -->
+    <div class="particles-container">
+        <div class="floating-element"></div>
+        <div class="floating-element"></div>
+        <div class="floating-element"></div>
+    </div>
+
+    <!-- Modern Header -->
+    <header class="modern-header">
+        <div class="header-container">
+            <a href="index.html" class="logo-container">
+                <div class="logo-icon">
+                    <i class="fas fa-landmark"></i>
+                </div>
+                <div class="logo-text">
+                    <h1>SOY PATRIMONIO</h1>
+                    <span>Descubre, Aprende y Protege</span>
+                </div>
+            </a>
+            
+            <!-- Navegación con Submenú -->
+            <nav class="nav-container">
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="mapa-historico.html" class="nav-link">Mapa Histórico</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="rincon-estudiantil.html" class="nav-link">
+                            Rincón Estudiantil
+                            <i class="fas fa-chevron-down"></i>
+                        </a>
+                        <div class="submenu">
+                            <a href="rincon-estudiantil.html?experiencia=san-martin" class="submenu-link">
+                                <i class="fas fa-university"></i>
+                                Experiencias San Martín de Tours 2022
+                            </a>
+                            <a href="rincon-estudiantil.html?experiencia=sugamuxi" class="submenu-link">
+                                <i class="fas fa-mountain"></i>
+                                Experiencias Sugamuxi
+                            </a>
+                        </div>
+                    </li>
+                    <li class="nav-item">
+                        <a href="explorando-ciudad.html" class="nav-link active">Explorando la Ciudad</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">Contacto</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section" style="background: linear-gradient(rgba(44, 62, 80, 0.85), rgba(44, 62, 80, 0.8)), url('https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80'); background-size: cover; background-position: center; background-attachment: fixed;">
+        <div class="hero-content">
+            <h1 class="hero-title">EXPLORANDO LA CIUDAD</h1>
+            <p class="hero-subtitle">
+                Un viaje interactivo por los rincones históricos, culturales y patrimoniales de Sogamoso. 
+                Descubre secretos, conoce historias y vive experiencias únicas.
+            </p>
+            <a href="#contenido" class="cta-button">
+                <i class="fas fa-compass"></i>
+                COMENZAR EXPLORACIÓN
+            </a>
+        </div>
+    </section>
+
+    <!-- Sección de Categorías -->
+    <section class="features-section" id="contenido">
+        <h2 class="section-title">Descubre por Categorías</h2>
+        <p class="section-subtitle">
+            Explora diferentes facetas de Sogamoso a través de estas categorías temáticas
+        </p>
+        
+        <div class="features-grid">
+            <!-- Historia -->
+            <div class="feature-card" data-category="historia">
+                <div class="feature-icon">
+                    <i class="fas fa-landmark"></i>
+                </div>
+                <h3>Historia</h3>
+                <p>
+                    Desde los primeros asentamientos muiscas hasta la actualidad. Conoce los eventos y personajes 
+                    que moldearon Sogamoso a lo largo del tiempo.
+                </p>
+                <button class="feature-link ver-contenido" data-category="historia">
+                    Explorar Historia
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+            </div>
+
+            <!-- Arquitectura -->
+            <div class="feature-card" data-category="arquitectura">
+                <div class="feature-icon">
+                    <i class="fas fa-archway"></i>
+                </div>
+                <h3>Arquitectura</h3>
+                <p>
+                    Estilos arquitectónicos, edificios emblemáticos y construcciones que cuentan 
+                    la evolución de Sogamoso a través de sus estructuras.
+                </p>
+                <button class="feature-link ver-contenido" data-category="arquitectura">
+                    Ver Arquitectura
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+            </div>
+
+            <!-- Gastronomía -->
+            <div class="feature-card" data-category="gastronomia">
+                <div class="feature-icon">
+                    <i class="fas fa-utensils"></i>
+                </div>
+                <h3>Gastronomía</h3>
+                <p>
+                    Sabores tradicionales, recetas ancestrales y platos que narran la fusión cultural 
+                    de nuestra comunidad a través de los alimentos.
+                </p>
+                <button class="feature-link ver-contenido" data-category="gastronomia">
+                    Descubrir Sabores
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+            </div>
+
+            <!-- Cultura -->
+            <div class="feature-card" data-category="cultura">
+                <div class="feature-icon">
+                    <i class="fas fa-theater-masks"></i>
+                </div>
+                <h3>Cultura</h3>
+                <p>
+                    Tradiciones, festivales, arte y expresiones culturales que mantienen viva 
+                    la identidad de Sogamoso y sus habitantes.
+                </p>
+                <button class="feature-link ver-contenido" data-category="cultura">
+                    Conocer Cultura
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTENIDO DE HISTORIA - PARQUE LAGUITO (VISIBLE POR DEFECTO) -->
+    <div class="contenido-estatico active" id="historia-content">
+        <div class="categoria-header">
+            <h2><i class="fas fa-landmark"></i> Historia de Sogamoso</h2>
+            <p>Un viaje a través del tiempo que ha moldeado nuestra identidad cultural</p>
+        </div>
+        
+        <div class="categoria-contenido">
+            <div class="categoria-texto">
+                <h3>Parque El Laguito</h3>
+                <p>El Parque La Laguna, conocido cariñosamente como "El Laguito", es uno de los espacios patrimoniales más importantes y queridos de Sogamoso. Este emblemático parque ha sido testigo de la transformación urbana y social de la ciudad durante décadas, convirtiéndose en un símbolo de identidad para los sogamoseños.</p>
+                
+                <p>Originalmente parte de una antigua estancia, el área fue transformada en parque público en la década de 1960. Desde entonces, se ha consolidado como el principal punto de encuentro familiar, espacio de recreación y pulmón verde del centro de la ciudad. Sus características más representativas incluyen el lago artificial central, áreas de juegos infantiles, senderos peatonales y zonas de descanso.</p>
+                
+                <p>El Laguito no es simplemente un espacio recreativo; es un libro abierto de memoria colectiva donde generaciones de sogamoseños han escrito sus historias familiares. Cada rincón del parque guarda recuerdos: desde los primeros patines sobre el hielo artificial en los años 70, los paseos en bote familiar, hasta los actuales festivales culturales y eventos comunitarios que aquí se realizan.</p>
+                
+                <p>En los últimos años, el parque ha sido objeto de importantes procesos de renovación y conservación, manteniendo su esencia mientras se adapta a las necesidades contemporáneas. Hoy, el Laguito sigue siendo el corazón verde de Sogamoso, donde convergen tradición y modernidad, y donde los estudiantes de la ciudad aprenden sobre la importancia de conservar y valorar los espacios públicos patrimoniales para las futuras generaciones.</p>
+            </div>
+            
+            <div class="categoria-imagen">
+                <img src="imagenes/munumento laguito.jpg" alt="Parque La Laguna (El Laguito) de Sogamoso">
+            </div>
+        </div>
+    </div>
+
+    <!-- Línea de Tiempo -->
+    <section class="timeline-section">
+        <div class="container">
+            <h2 class="section-title">Línea de Tiempo de Visitas</h2>
+            <p class="section-subtitle">
+                Recorrido histórico de las visitas estudiantiles a los lugares patrimoniales de Sogamoso
+            </p>
+            
+            <div class="timeline">
+                <!-- Año 2018 - Contenedor se adapta a la imagen -->
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        
+                        <div class="timeline-text">
+                           
+                            <p>Inicio del programa de visitas estudiantiles a sitios patrimoniales como el Parque Laguito.</p>
+                        </div>
+                        <div class="timeline-image-container auto-height">
+                            <img src="imagenes/saliendo del cole.jpg" alt="Saliendo del cole" class="timeline-image adaptive">
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                    
+                        <div class="timeline-text">
+                           
+                            <p>estacion 1.</p>
+                        </div>
+                        <div class="timeline-image-container auto-height">
+                            <img src="imagenes/Nuestra primera estacion.jpg" alt="Visitas 2019" class="timeline-image adaptive">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Año 2020 -->
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-year">2020</div>
+                        <div class="timeline-text">
+                            <h3>Visitas Virtuales</h3>
+                            <p>Adaptación del programa con recorridos virtuales durante la pandemia.</p>
+                        </div>
+                        <div class="timeline-image-container auto-height">
+                            <img src="imagenes/timeline/2020.jpg" alt="Visitas 2020" class="timeline-image adaptive">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Año 2021 -->
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-year">2021</div>
+                        <div class="timeline-text">
+                            <h3>Retorno Presencial</h3>
+                            <p>Reanudación de las visitas presenciales con protocolos de bioseguridad.</p>
+                        </div>
+                        <div class="timeline-image-container auto-height">
+                            <img src="imagenes/timeline/2021.jpg" alt="Visitas 2021" class="timeline-image adaptive">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Año 2022 -->
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-year">2022</div>
+                        <div class="timeline-text">
+                            <h3>Rutas Temáticas</h3>
+                            <p>Implementación de rutas especializadas por temas históricos y culturales.</p>
+                        </div>
+                        <div class="timeline-image-container auto-height">
+                            <img src="imagenes/timeline/2022.jpg" alt="Visitas 2022" class="timeline-image adaptive">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Año 2023 -->
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-year">2023</div>
+                        <div class="timeline-text">
+                            <h3>Proyectos Estudiantiles</h3>
+                            <p>Los estudiantes presentan investigaciones sobre patrimonio local.</p>
+                        </div>
+                        <div class="timeline-image-container auto-height">
+                            <img src="imagenes/timeline/2023.jpg" alt="Visitas 2023" class="timeline-image adaptive">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Año 2024 -->
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-year">2024</div>
+                        <div class="timeline-text">
+                            <h3>Nuevas Rutas</h3>
+                            <p>Exploración de zonas recientemente restauradas y puestas en valor.</p>
+                        </div>
+                        <div class="timeline-image-container auto-height">
+                            <img src="imagenes/timeline/2024.jpg" alt="Visitas 2024" class="timeline-image adaptive">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="modern-footer">
+        <div class="footer-content">
+            <div class="footer-column">
+                <h3>SOY PATRIMONIO</h3>
+                <p>
+                    Plataforma educativa interactiva diseñada para que los niños descubran, 
+                    valoren y protejan el patrimonio histórico y cultural de Sogamoso.
+                </p>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/soypatrimonio" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-column">
+                <h3>Explorar</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html"><i class="fas fa-home"></i> Inicio</a></li>
+                    <li><a href="mapa-historico.html"><i class="fas fa-map-marker-alt"></i> Mapa Histórico</a></li>
+                    <li><a href="rincon-estudiantil.html"><i class="fas fa-graduation-cap"></i> Rincón Estudiantil</a></li>
+                    <li><a href="explorando-ciudad.html"><i class="fas fa-city"></i> Explorando la Ciudad</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3>Experiencias</h3>
+                <ul class="footer-links">
+                    <li><a href="rincon-estudiantil.html?experiencia=san-martin"><i class="fas fa-university"></i> San Martín de Tours 2022</a></li>
+                    <li><a href="rincon-estudiantil.html?experiencia=sugamuxi"><i class="fas fa-mountain"></i> Experiencias Sugamuxi</a></li>
+                    <li><a href="#"><i class="fas fa-book"></i> Guías Educativas</a></li>
+                    <li><a href="#"><i class="fas fa-download"></i> Recursos Descargables</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3>Contacto</h3>
+                <ul class="footer-links">
+                    <li><a href="#"><i class="fas fa-envelope"></i> info@soypatrimonio.org</a></li>
+                    <li><a href="#"><i class="fas fa-phone"></i> +57 300 123 4567</a></li>
+                    <li><a href="#"><i class="fas fa-map"></i> Sogamoso, Colombia</a></li>
+                    <li><a href="#"><i class="fas fa-school"></i> Para Colegios</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="copyright">
+            <p>&copy; 2025 Soy Patrimonio. Todos los derechos reservados.</p>
+            <p style="margin-top: 10px; font-size: 0.9rem;">
+                Diseñado con  para las futuras generaciones de guardianes del patrimonio.
+            </p>
+        </div>
+    </footer>
+
+    <script src="js/inicio.js"></script>
+    <script src="js/Explorando ciudad .js"></script>
+</body>
+</html>

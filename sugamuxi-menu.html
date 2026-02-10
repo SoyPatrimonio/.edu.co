@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patrimonio Cultural de Sogamoso - Sugamuxi Menu</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {opacity: 1 !important;}
+    </style>
+    <link rel="stylesheet" href="css/sugamuxi-menu.css">
+    <link rel="icon" href="imagenes/logo_icon.ico">
+</head>
+<body>
+    <header class="modern-header">
+        <div class="header-container">
+            <a href="sugamuxi-menu.html" class="logo-container">
+                <div class="logo-icon">
+                    <i class="fas fa-school"></i>
+                </div>
+                <div class="logo-text">
+                    <h1>SUGAMUXI MENU</h1>
+                    <span>experiencias sugamuxi</span>
+                </div>
+            </a>
+            
+            <nav class="nav-container">
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="sugamuxi-menu.html" class="nav-link">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="mapa-historico.html" class="nav-link">Mapa Histórico</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link active">
+                            Rincón Estudiantil
+                            <i class="fas fa-chevron-down"></i>
+                        </a>
+                        <div class="submenu">
+                            <a href="san-martin-menu.html" class="submenu-link">
+                                <i class="fas fa-university"></i>
+                                San Martín de Tours 2022
+                            </a>
+                            <a href="sugamuxi-menu.html" class="submenu-link">
+                                <i class="fas fa-landmark"></i>
+                                experiencias sugamuxi
+                            </a>
+                        </div>
+                    </li>
+                    <li class="nav-item">
+                        <a href="Explorando -ciudad.html" class="nav-link">Exploracion la ciudad</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link">Contacto</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero-section">
+        <div class="hero-content">
+            <h1 class="hero-title">experiencias sugamuxi</h1>
+            <p class="hero-subtitle">
+                Descubre la riqueza histórica y cultural de la Ciudad del Sol. 
+                Investigaciones y proyectos estudiantiles sobre nuestro legado Muisca y tradiciones boyacenses.
+            </p>
+        </div>
+    </section>
+
+    <section class="intro-section">
+        <div class="intro-content">
+            <h2 class="intro-title">Nuestra Herencia Cultural</h2>
+            <p class="intro-text">
+                En el Colegio Sugamuxi, nuestros estudiantes investigan y documentan el invaluable patrimonio 
+                cultural de Sogamoso, Boyacá. Desde los vestigios de la civilización Muisca hasta las tradiciones 
+                vivas de nuestra comunidad, cada proyecto busca preservar y difundir la identidad sogamoseña. 
+                Estos trabajos representan nuestro compromiso con la valoración de las raíces que nos definen.
+            </p>
+        </div>
+    </section>
+
+    <section class="patrimonio-gallery">
+        <div class="gallery-container">
+            <h2 class="gallery-title">Explora Nuestro Patrimonio</h2>
+            <p class="gallery-subtitle">Haz clic en cada elemento para descubrir más sobre nuestra herencia cultural</p>
+            
+            <div class="timeline-section">
+                <h3 class="timeline-title">
+                    <i class="fas fa-history"></i> Línea del Tiempo Cultural
+                </h3>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-date">Época Precolombina</div>
+                        <div class="timeline-content">
+                            <h4>Civilización Muisca</h4>
+                            <p>Sogamoso fue el centro religioso de los Muiscas, conocido como Suamox o Ciudad del Sol.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">1537</div>
+                        <div class="timeline-content">
+                            <h4>Fundación Española</h4>
+                            <p>Llegada de los conquistadores y establecimiento de la ciudad colonial.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">1810-1819</div>
+                        <div class="timeline-content">
+                            <h4>Independencia</h4>
+                            <p>Participación activa en la lucha por la independencia de Colombia.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">Actualidad</div>
+                        <div class="timeline-content">
+                            <h4>Patrimonio Vivo</h4>
+                            <p>Conservación de tradiciones, arquitectura y cultura local.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Todo el Patrimonio</button>
+                <button class="filter-btn" data-filter="arqueologico">
+                    <i class="fas fa-monument"></i> Arqueológico
+                </button>
+                <button class="filter-btn" data-filter="arquitectonico">
+                    <i class="fas fa-building"></i> Arquitectónico
+                </button>
+                <button class="filter-btn" data-filter="natural">
+                    <i class="fas fa-tree"></i> Natural
+                </button>
+                <button class="filter-btn" data-filter="inmaterial">
+                    <i class="fas fa-music"></i> Inmaterial
+                </button>
+                <button class="filter-btn" data-filter="gastronomico">
+                    <i class="fas fa-utensils"></i> Gastronómico
+                </button>
+            </div>
+
+            <div class="patrimonio-grid">
+                <div class="patrimonio-item" data-category="arqueologico">
+                    <div class="card-flip">
+                        <div class="card-front">
+                            <div class="card-image">
+                                <img src="imagenes/templo-del-sol.jpg" alt="Templo del Sol" class="card-img">
+                                <div class="card-overlay">
+                                    <span class="card-category">Patrimonio Arqueológico</span>
+                                </div>
+                                <div class="card-importance">
+                                    <i class="fas fa-star"></i> Monumento Nacional
+                                </div>
+                            </div>
+                            <div class="card-info">
+                                <h3 class="card-title">Templo del Sol</h3>
+                                <p class="card-date">Época Muisca - Siglo XV</p>
+                                <div class="card-preview">
+                                    <p>Centro religioso más importante de los Muiscas. Reconstrucción del templo original...</p>
+                                </div>
+                                <button class="view-details-btn">
+                                    <i class="fas fa-search"></i> Explorar Patrimonio
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="card-back">
+                            <div class="back-content">
+                                <h4><i class="fas fa-landmark"></i> Templo del Sol</h4>
+                                
+                                <p><strong>Importancia:</strong> Centro espiritual Muisca dedicado al dios Sol (Sué).</p>
+                                <p><strong>Ubicación:</strong> Museo Arqueológico de Sogamoso.</p>
+                                <p><strong>Características:</strong> Reconstrucción de 18 metros de altura, cerámica Muisca.</p>
+                                <div class="patrimonio-stats">
+                                    <div class="stat">
+                                        <i class="fas fa-calendar-alt"></i>
+                                        <span>Siglo XV</span>
+                                    </div>
+                                    <div class="stat">
+                                        <i class="fas fa-ruler-vertical"></i>
+                                        <span>18m altura</span>
+                                    </div>
+                                    <div class="stat">
+                                        <i class="fas fa-monument"></i>
+                                        <span>Monumento</span>
+                                    </div>
+                                </div>
+                                <button class="close-details-btn">
+                                    <i class="fas fa-times"></i> Cerrar
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="patrimonio-item" data-category="natural">
+                    <div class="card-flip">
+                        <div class="card-front">
+                            <div class="card-image">
+                                <img src="imagenes/laguna-tota.jpg" alt="Laguna de Tota" class="card-img">
+                                <div class="card-overlay">
+                                    <span class="card-category">Patrimonio Natural</span>
+                                </div>
+                            </div>
+                            <div class="card-info">
+                                <h3 class="card-title">museo de sogamoso</h3>
+                                <p class="card-date">Ecosistema Andino</p>
+                                <div class="card-preview">
+                                    <p>La laguna más grande de Colombia, ubicada cerca de Sogamoso. Reserva natural...</p>
+                                </div>
+                                <button class="view-details-btn">
+                                    <i class="fas fa-search"></i> Explorar Patrimonio
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="card-back">
+                            <div class="back-content">
+                                <h4><i class="fas fa-water"></i> Laguna de Tota</h4>
+                                <p><strong>Importancia:</strong> Mayor cuerpo de agua natural de Colombia.</p>
+                                <p><strong>Ubicación:</strong> Municipios de Cuítiva, Tota y Aquitania.</p>
+                                <p><strong>Características:</strong> 55 km², 3.015 msnm, producción truchícola.</p>
+                                <div class="patrimonio-stats">
+                                    <div class="stat">
+                                        <i class="fas fa-expand-arrows-alt"></i>
+                                        <span>55 km²</span>
+                                    </div>
+                                    <div class="stat">
+                                        <i class="fas fa-mountain"></i>
+                                        <span>3.015 msnm</span>
+                                    </div>
+                                    <div class="stat">
+                                        <i class="fas fa-fish"></i>
+                                        <span>Trucha</span>
+                                    </div>
+                                </div>
+                                <button class="close-details-btn">
+                                    <i class="fas fa-times"></i> Cerrar
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="patrimonio-item" data-category="arquitectonico">
+                    <div class="card-flip">
+                        <div class="card-front">
+                            <div class="card-image">
+                                <img src="imagenes/iglesia-san-martin.jpg" alt="Iglesia San Martín" class="card-img">
+                                <div class="card-overlay">
+                                    <span class="card-category">Patrimonio Arquitectónico</span>
+                                </div>
+                            </div>
+                            <div class="card-info">
+                                <h3 class="card-title">Iglesia San Martín de Tours</h3>
+                                <p class="card-date">Siglo XVII</p>
+                                <div class="card-preview">
+                                    <p>Templo colonial de estilo barroco, considerado uno de los más antiguos de Boyacá...</p>
+                                </div>
+                                <button class="view-details-btn">
+                                    <i class="fas fa-search"></i> Explorar Patrimonio
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="card-back">
+                            <div class="back-content">
+                                <h4><i class="fas fa-church"></i> Iglesia San Martín</h4>
+                                <p><strong>Importancia:</strong> Uno de los templos coloniales más antiguos de Boyacá.</p>
+                                <p><strong>Ubicación:</strong> Plaza Principal de Sogamoso.</p>
+                                <p><strong>Características:</strong> Estilo barroco, retablo dorado, arte religioso.</p>
+                                <div class="patrimonio-stats">
+                                    <div class="stat">
+                                        <i class="fas fa-calendar"></i>
+                                        <span>Siglo XVII</span>
+                                    </div>
+                                    <div class="stat">
+                                        <i class="fas fa-paint-brush"></i>
+                                        <span>Barroco</span>
+                                    </div>
+                                    <div class="stat">
+                                        <i class="fas fa-heart"></i>
+                                        <span>Patrimonio</span>
+                                    </div>
+                                </div>
+                                <button class="close-details-btn">
+                                    <i class="fas fa-times"></i> Cerrar
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="patrimonio-item" data-category="inmaterial">
+                    <div class="card-flip">
+                        <div class="card-front">
+                            <div class="card-image">
+                                <img src="imagenes/musica-tradicional.jpg" alt="Música tradicional" class="card-img">
+                                <div class="card-overlay">
+                                    <span class="card-category">Patrimonio Inmaterial</span>
+                                </div>
+                            </div>
+                            <div class="card-info">
+                                <h3 class="card-title">Música Tradicional</h3>
+                                <p class="card-date">Guabina y Torbellino</p>
+                                <div class="card-preview">
+                                    <p>Ritmos tradicionales boyacenses como la guabina y el torbellino...</p>
+                                </div>
+                                <button class="view-details-btn">
+                                    <i class=""></i> Explorar Patrimonio
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="card-back">
+                            <div class="back-content">
+                                <h4><i class="fas fa-music"></i> Música Tradicional</h4>
+                                <p><strong>Importancia:</strong> Expresión cultural viva de la región boyacense.</p>
+                                <p><strong>Ritmos:</strong> Guabina, torbellino, bambuco, pasillo.</p>
+                                <p><strong>Instrumentos:</strong> Tiple, guitarra, requinto, bandola, chucho.</p>
+                                <div class="patrimonio-stats">
+                                    <div class="stat">
+                                        <i class="fas fa-guitar"></i>
+                                        <span>Tiple</span>
+                                    </div>
+                                    <div class="stat">
+                                        <i class="fas fa-drum"></i>
+                                        <span>Chucho</span>
+                                    </div>
+                                    <div class="stat">
+                                        <i class="fas fa-users"></i>
+                                        <span>Tradición</span>
+                                    </div>
+                                </div>
+                                <button class="close-details-btn">
+                                    <i class="fas fa-times"></i> Cerrar
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="patrimonio-item" data-category="gastronomico">
+                    <div class="card-flip">
+                        <div class="card-front">
+                            <div class="card-image">
+                                <img src="imagenes/gastronomia-boyacense.jpg" alt="Gastronomía boyacense" class="card-img">
+                                <div class="card-overlay">
+                                    <span class="card-category">Patrimonio Gastronómico</span>
+                                </div>
+                            </div>
+                            <div class="card-info">
+                                <h3 class="card-title">Gastronomía Sogamoseña</h3>
+                                <p class="card-date">Sabores Tradicionales</p>
+                                <div class="card-preview">
+                                    <p>Platos típicos como el mute, cuchuco de trigo, tamales y masato...</p>
+                                </div>
+                                <button class="view-details-btn">
+                                    <i class="fas fa-search"></i> Explorar Patrimonio
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="card-back">
+                            <div class="back-content">
+                                <h4><i class="fas fa-utensils"></i> Gastronomía Tradicional</h4>
+                                <p><strong>Importancia:</strong> Saberes culinarios transmitidos por generaciones.</p>
+                                <p><strong>Platos:</strong> Mute, cuchuco de trigo, tamales, masato, arepas boyacenses.</p>
+                                <p><strong>Ingredientes:</strong> Papa, maíz, trigo, arracacha, habas.</p>
+                                <div class="patrimonio-stats">
+                                    <div class="stat">
+                                        <i class="fas fa-apple-alt"></i>
+                                        <span>Ingredientes</span>
+                                    </div>
+                                    <div class="stat">
+                                        <i class="fas fa-cheese"></i>
+                                        <span>Recetas</span>
+                                    </div>
+                                    <div class="stat">
+                                        <i class="fas fa-history"></i>
+                                        <span>Tradición</span>
+                                    </div>
+                                </div>
+                                <button class="close-details-btn">
+                                    <i class="fas fa-times"></i> Cerrar
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="patrimonio-item" data-category="inmaterial">
+                    <div class="card-flip">
+                        <div class="card-front">
+                            <div class="card-image">
+                                <img src="imagenes/artesanias-fique.jpg" alt="Artesanías en fique" class="card-img">
+                                <div class="card-overlay">
+                                    <span class="card-category">Artesanías Tradicionales</span>
+                                </div>
+                            </div>
+                            <div class="card-info">
+                                <h3 class="card-title">Artesanías en Fique</h3>
+                                <p class="card-date">Técnica Ancestral</p>
+                                <div class="card-preview">
+                                    <p>Trabajos artesanales con fibra de fique, técnica heredada de culturas indígenas...</p>
+                                </div>
+                                <button class="view-details-btn">
+                                    <i class="fas fa-search"></i> Explorar Patrimonio
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="card-back">
+                            <div class="back-content">
+                                <h4><i class="fas fa-hands"></i> Artesanías en Fique</h4>
+                                <p><strong>Importancia:</strong> Técnica artesanal de origen indígena.</p>
+                                <p><strong>Productos:</strong> Alpargatas, mochilas, sogas, artículos decorativos.</p>
+                                <p><strong>Técnica:</strong> Tejido manual de fibra de fique (Agave).</p>
+                                <div class="patrimonio-stats">
+                                    <div class="stat">
+                                        <i class="fas fa-leaf"></i>
+                                        <span>Fibra Natural</span>
+                                    </div>
+                                    <div class="stat">
+                                        <i class="fas fa-knot"></i>
+                                        <span>Tejido</span>
+                                    </div>
+                                    <div class="stat">
+                                        <i class="fas fa-user-check"></i>
+                                        <span>Artesanos</span>
+                                    </div>
+                                </div>
+                                <button class="close-details-btn">
+                                    <i class="fas fa-times"></i> Cerrar
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="patrimonio-item" data-category="natural">
+                    <div class="card-flip">
+                        <div class="card-front">
+                            <div class="card-image">
+                                <img src="imagenes/paramo-siscunsi.jpg" alt="Páramo de Siscunsí" class="card-img">
+                                <div class="card-overlay">
+                                    <span class="card-category">Patrimonio Natural</span>
+                                </div>
+                            </div>
+                            <div class="card-info">
+                                <h3 class="card-title">Páramo de Siscunsí</h3>
+                                <p class="card-date">Reserva Natural</p>
+                                <div class="card-preview">
+                                    <p>Ecosistema de páramo, fuente hídrica y hábitat de flora y fauna única...</p>
+                                </div>
+                                <button class="view-details-btn">
+                                    <i class="fas fa-search"></i> Explorar Patrimonio
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="card-back">
+                            <div class="back-content">
+                                <h4><i class="fas fa-mountain"></i> Páramo de Siscunsí</h4>
+                                <p><strong>Importancia:</strong> Fuente hídrica y ecosistema estratégico.</p>
+                                <p><strong>Ubicación:</strong> Corregimiento de Siscunsí, Sogamoso.</p>
+                                <p><strong>Características:</strong> Frailejones, lagunas, especies endémicas.</p>
+                                <div class="patrimonio-stats">
+                                    <div class="stat">
+                                        <i class="fas fa-tint"></i>
+                                        <span>Fuente Hídrica</span>
+                                    </div>
+                                    <div class="stat">
+                                        <i class="fas fa-leaf"></i>
+                                        <span>Frailejones</span>
+                                    </div>
+                                    <div class="stat">
+                                        <i class="fas fa-dove"></i>
+                                        <span>Fauna</span>
+                                    </div>
+                                </div>
+                                <button class="close-details-btn">
+                                    <i class="fas fa-times"></i> Cerrar
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="patrimonio-item" data-category="inmaterial">
+                    <div class="card-flip">
+                        <div class="card-front">
+                            <div class="card-image">
+                                <img src="imagenes/fiestas-san-martin.jpg" alt="Fiestas de San Martín" class="card-img">
+                                <div class="card-overlay">
+                                    <span class="card-category">Festividades Tradicionales</span>
+                                </div>
+                            </div>
+                            <div class="card-info">
+                                <h3 class="card-title">Fiestas de San Martín</h3>
+                                <p class="card-date">Noviembre Anual</p>
+                                <div class="card-preview">
+                                    <p>Festividades patronales en honor a San Martín de Tours, con procesiones y eventos culturales...</p>
+                                </div>
+                                <button class="view-details-btn">
+                                    <i class="fas fa-search"></i> Explorar Patrimonio
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="card-back">
+                            <div class="back-content">
+                                <h4><i class="fas fa-calendar-alt"></i> Fiestas de San Martín</h4>
+                                <p><strong>Importancia:</strong> Principal festividad religiosa y cultural de Sogamoso.</p>
+                                <p><strong>Fecha:</strong> 11 de Noviembre (feriado local).</p>
+                                <p><strong>Actividades:</strong> Procesiones, conciertos, ferias, eventos culturales.</p>
+                                <div class="patrimonio-stats">
+                                    <div class="stat">
+                                        <i class="fas fa-church"></i>
+                                        <span>Religioso</span>
+                                    </div>
+                                    <div class="stat">
+                                        <i class="fas fa-music"></i>
+                                        <span>Cultural</span>
+                                    </div>
+                                    <div class="stat">
+                                        <i class="fas fa-users"></i>
+                                        <span>Comunidad</span>
+                                    </div>
+                                </div>
+                                <button class="close-details-btn">
+                                    <i class="fas fa-times"></i> Cerrar
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="patrimonio-stats-section">
+                <h3 class="stats-title">
+                    <i class="fas fa-chart-bar"></i> Nuestro Patrimonio en Números
+                </h3>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-monument"></i>
+                        </div>
+                        <div class="stat-number">15+</div>
+                        <div class="stat-text">Sitios Arqueológicos</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-building"></i>
+                        </div>
+                        <div class="stat-number">25+</div>
+                        <div class="stat-text">Edificios Patrimoniales</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-tree"></i>
+                        </div>
+                        <div class="stat-number">8</div>
+                        <div class="stat-text">Áreas Naturales Protegidas</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-music"></i>
+                        </div>
+                        <div class="stat-number">12+</div>
+                        <div class="stat-text">Tradiciones Culturales Vivas</div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="modern-footer">
+        <div class="footer-content">
+            <div class="footer-column">
+                <h3>SUGAMUXI MENU</h3>
+                <p>
+                    Plataforma educativa del Colegio Sugamuxi dedicada a documentar y compartir 
+                    el patrimonio cultural de Sogamoso, Boyacá.
+                </p>
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.youtube.com/@danielangarita7553" class="social-link"><i class="fab fa-youtube"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-column">
+                <h3>Explorar</h3>
+                <ul class="footer-links">
+                    <li><a href="sugamuxi-menu.html"><i class="fas fa-home"></i> Inicio</a></li>
+                    <li><a href="mapa-historico.html"><i class="fas fa-map-marker-alt"></i> Mapa Histórico</a></li>
+                    <li><a href="rincon-estudiantil.html"><i class="fas fa-landmark"></i> Patrimonio Cultural</a></li>
+                    <li><a href="colecciones-sugamuxi.html"><i class="fas fa-images"></i> Colecciones</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3>Categorías Patrimoniales</h3>
+                <ul class="footer-links">
+                    <li><a href="#"><i class="fas fa-monument"></i> Arqueológico</a></li>
+                    <li><a href="#"><i class="fas fa-building"></i> Arquitectónico</a></li>
+                    <li><a href="#"><i class="fas fa-tree"></i> Natural</a></li>
+                    <li><a href="#"><i class="fas fa-music"></i> Inmaterial</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3>Contacto</h3>
+                <ul class="footer-links">
+                    <li><a href="https://www.iesugamuxi.controlacademico.com/"><i class="fas fa-school"></i> Colegio Sugamuxi</a></li>
+                    <li><a href="#"><i class="fas fa-map"></i> Sogamoso, Boyacá</a></li>
+                    <li><a href="#"><i class="fas fa-envelope"></i> patrimonio@sugamuxi.edu.co</a></li>
+                    <li><a href="#"><i class="fas fa-download"></i> Guías Patrimoniales</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="copyright">
+            <p>&copy; 2023 Colegio Sugamuxi - Patrimonio Cultural de Sogamoso. Todos los derechos reservados.</p>
+            <p style="margin-top: 10px; font-size: 0.9rem;">
+                "Un pueblo que olvida sus raíces, pierde su identidad" - Proyecto de Investigación Cultural Estudiantil
+            </p>
+        </div>
+    </footer>
+
+    <script src="js/sugamuxi-menu.js"></script>
+</body>
+</html>

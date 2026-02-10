@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Rincón Estudiantil - Proyectos de investigación histórica y patrimonial de colegios">
+    <meta name="theme-color" content="#2c3e50">
+    
+    <title>Rincón Estudiantil - Selecciona Colegio | Soy Patrimonio</title>
+    
+    <!-- Preload de recursos críticos -->
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style" crossorigin>
+    <link rel="preload" href="css/rincon-estudiantil.css" as="style">
+    <link rel="preload" href="js/rincon-estudiantil.js" as="script">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" 
+          integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" 
+          crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="css/rincon-estudiantil.css">
+    <link rel="icon" href="imagenes/logo_icon.ico" type="image/x-icon">
+</head>
+<body>
+    <!-- Particles se generarán vía JS -->
+    <div class="particles-container" id="particlesContainer" aria-hidden="true"></div>
+
+    <!-- Header mejorado con ARIA -->
+    <header class="modern-header" role="banner">
+        <div class="header-container">
+            <a href="index.html" class="logo-container" aria-label="Soy Patrimonio - Inicio">
+                <div class="logo-icon" aria-hidden="true">
+                    <i class="fas fa-landmark"></i>
+                </div>
+                <div class="logo-text">
+                    <h1>SOY PATRIMONIO</h1>
+                    <span>Descubre, Aprende y Protege</span>
+                </div>
+            </a>
+            
+            <!-- Navegación con mejor accesibilidad -->
+            <nav class="nav-container" aria-label="Navegación principal">
+                <ul class="nav-menu" role="menubar">
+                    <li class="nav-item" role="none">
+                        <a href="index.html" class="nav-link" role="menuitem">Inicio</a>
+                    </li>
+                    <li class="nav-item" role="none">
+                        <a href="mapa-historico.html" class="nav-link" role="menuitem">Mapa Histórico</a>
+                    </li>
+                    <li class="nav-item" role="none" aria-haspopup="true">
+                        <a href="rincon-estudiantil.html" class="nav-link active" 
+                           role="menuitem" aria-expanded="false">
+                            Rincón Estudiantil
+                            <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                        </a>
+                        <div class="submenu" role="menu" aria-label="Submenú Rincón Estudiantil">
+                            <a href="san-martin-menu.html" class="submenu-link" role="menuitem">
+                                <i class="fas fa-university" aria-hidden="true"></i>
+                                San Martín de Tours
+                            </a>
+                            <a href="sugamuxi-menu.html" class="submenu-link" role="menuitem">
+                                <i class="fas fa-school" aria-hidden="true"></i>
+                                Colegio Sugamuxi
+                            </a>
+                        </div>
+                    </li>
+                    <li class="nav-item" role="none">
+                        <a href="Explorando -ciudad.html" class="nav-link" role="menuitem">Explorando la ciudad</a>
+                    </li>
+                    <li class="nav-item" role="none">s
+                        <a href="contacto.html" class="nav-link" role="menuitem">Contacto</a>
+                    </li>
+                </ul>
+            </nav>
+            
+            <!-- Botón menú móvil -->
+            <button class="mobile-menu-button" aria-label="Abrir menú" aria-expanded="false">
+                <i class="fas fa-bars" aria-hidden="true"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section" aria-labelledby="hero-title">
+        <div class="hero-content">
+            <h1 id="hero-title" class="hero-title" aria-label="Rincón Estudiantil">RINCÓN ESTUDIANTIL</h1>
+            <p class="hero-subtitle">
+                Descubre los proyectos estudiantiles de investigación histórica y patrimonial. 
+                Selecciona un colegio para explorar trabajos creativos y aportar tus ideas.
+            </p>
+        </div>
+    </section>
+
+    <!-- Contenido Principal -->
+    <main id="main-content" class="main-content" role="main">
+        <h1 class="page-title">SELECCIONA UN COLEGIO</h1>
+        <p class="page-subtitle">
+            Explora los proyectos de investigación histórica realizados por estudiantes 
+            y contribuye con tu propio trabajo sobre el patrimonio cultural
+        </p>
+
+        <!-- Grid de Colegios con semántica mejorada -->
+        <div class="colegios-grid" role="list" aria-label="Lista de colegios">
+            <!-- Colegio San Martín de Tours -->
+            <article class="colegio-card" role="listitem">
+                <a href="san-martin-menu.html" class="colegio-card-link" aria-label="Ver proyectos del Colegio San Martín de Tours">
+                    <div class="colegio-header">
+                        <div class="colegio-icon" style="background: linear-gradient(135deg, #e74c3c 0%, #ff7f50 100%);" 
+                             aria-hidden="true">
+                            <i class="fas fa-university"></i>
+                        </div>
+                        <div class="colegio-titulo">
+                            <h3>Colegio San Martín de Tours</h3>
+                            <span class="badge">Proyectos 2022</span>
+                        </div>
+                    </div>
+                    
+                    <div class="colegio-contenido">
+                        <p>
+                            Explora los proyectos de investigación histórica realizados por estudiantes del 
+                            Colegio San Martín de Tours. Incluye trabajos sobre patrimonio cultural y 
+                            arquitectónico de la región.
+                        </p>
+                        
+                        <div class="colegio-btn">
+                            <span>Ver Proyectos</span>
+                            <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                        </div>
+                    </div>
+                </a>
+            </article>
+
+            <!-- Colegio Sugamuxi -->
+            <article class="colegio-card" role="listitem">
+                <a href="sugamuxi-menu.html" class="colegio-card-link" aria-label="Ver proyectos del Colegio Sugamuxi">
+                    <div class="colegio-header">
+                        <div class="colegio-icon" style="background: linear-gradient(135deg, #3498db 0%, #2980b9 100%);" 
+                             aria-hidden="true">
+                            <i class="fas fa-school"></i>
+                        </div>
+                        <div class="colegio-titulo">
+                            <h3>Colegio Sugamuxi</h3>
+                            <span class="badge">Patrimonio Natural</span>
+                        </div>
+
+                    </div>
+                    
+                    <div class="colegio-contenido">
+                        <p>
+                            Descubre los estudios sobre patrimonio natural y arquitectura tradicional 
+                            realizados por estudiantes del Colegio Sugamuxi. Proyectos enfocados en 
+                            conservación ambiental y técnicas ancestrales.
+                        </p>
+                        
+                        <div class="colegio-btn">
+                            <span>Ver Proyectos</span>
+                            <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                        </div>
+                    </div>
+                </a>
+            </article>
+        </div>
+    </main>
+
+    <!-- Footer mejorado -->
+    <footer class="modern-footer" role="contentinfo">
+        <div class="footer-content">
+            <div class="footer-column">
+                <h3>SOY PATRIMONIO</h3>
+                <p>
+                    Plataforma educativa interactiva diseñada para que los niños descubran, 
+                    valoren y protejan el patrimonio histórico y cultural.
+                </p>
+                <div class="social-links">
+                    <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+                    <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                    <a href="#" class="social-link" aria-label="YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+                    <a href="#" class="social-link" aria-label="TikTok"><i class="fab fa-tiktok" aria-hidden="true"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-column">
+                <h3>Explorar</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html"><i class="fas fa-home" aria-hidden="true"></i> Inicio</a></li>
+                    <li><a href="mapa-historico.html"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Mapa Histórico</a></li>
+                    <li><a href="rincon-estudiantil.html" class="active"><i class="fas fa-graduation-cap" aria-hidden="true"></i> Rincón Estudiantil</a></li>
+                    <li><a href="galeria.html"><i class="fas fa-camera" aria-hidden="true"></i> Galería</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3>Colegios</h3>
+                <ul class="footer-links">
+                    <li><a href="san-martin-menu.html"><i class="fas fa-university" aria-hidden="true"></i> San Martín de Tours</a></li>
+                    <li><a href="sugamuxi-menu.html"><i class="fas fa-school" aria-hidden="true"></i> Colegio Sugamuxi</a></li>
+                    <li><a href="guias.html"><i class="fas fa-book" aria-hidden="true"></i> Guías Educativas</a></li>
+                    <li><a href="recursos.html"><i class="fas fa-download" aria-hidden="true"></i> Recursos Descargables</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column">
+                <h3>Contacto</h3>
+                <ul class="footer-links">
+                    <li><a href="mailto:info@soypatrimonio.org"><i class="fas fa-envelope" aria-hidden="true"></i> info@soypatrimonio.org</a></li>
+                    <li><a href="tel:+571234567890"><i class="fas fa-phone" aria-hidden="true"></i> +57 123 456 7890</a></li>
+                    <li><a href="https://maps.google.com/?q=Sogamoso,Boyacá" target="_blank" rel="noopener noreferrer"><i class="fas fa-map-marker-alt" aria-hidden="true"></i> Sogamoso, Boyacá</a></li>
+                    <li><a href="soporte.html"><i class="fas fa-question-circle" aria-hidden="true"></i> Soporte</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="copyright">
+            <p>&copy; <span id="current-year">2024</span> Soy Patrimonio. Todos los derechos reservados.</p>
+            <p class="footer-credits">Desarrollado con <i class="fas fa-heart" aria-hidden="true"></i> para la educación patrimonial</p>
+        </div>
+    </footer>
+
+    <!-- Scripts al final del body -->
+    <script src="js/rincon-estudiantil.js" defer></script>
+</body>
+</html>
